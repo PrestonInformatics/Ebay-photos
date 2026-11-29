@@ -1,6 +1,6 @@
 Tom Brady Figurine — Photo Gallery      
-       *Tom Brady* Gladiators of the Gridiron New England Patriots Action Figure NIP
 
+**Tom Brady** Gladiators of the Gridiron New England Patriots Action Figure NIP
 
 Additional photos and close-up details for the eBay listing are organized in this repository.
 
