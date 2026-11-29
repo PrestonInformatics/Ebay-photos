@@ -10,5 +10,12 @@ Additional photos and close-up details for the eBay listing are organized in thi
 * wear. The bear has been on set on a display self for 17 years, Not in direct sunlight 
 * **Photo Notes:** photos showing the Bear and will include packing and condition ojust before shipping
 
+* **Brand:** The Petting Zoo
+* **Character / Subject:** Barack Obama (44th President of the United States)
+* **Year / Era:** 2009 (44th Presidency era) bought at the inaugeration.
+* **Type:**  Plush Bear / Collectible
+* **Color:** Blue with red, white, and blue accents
+* **SKU / Tag Code:** 209100 (from hangtag)
+
 ## Buyer Info
 * Shared for reference regarding the sold eBay item.
